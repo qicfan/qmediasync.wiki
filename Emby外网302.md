@@ -5,7 +5,7 @@
 - 重启容器或进程
 
 ## HTTP
-- 浏览器打开http://qmediasync_ip：8095
+- 浏览器打开http://qmediasync_ip:8095
 
 ## HTTPS
 - 将证书文件放入config文件夹

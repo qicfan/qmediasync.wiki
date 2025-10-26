@@ -14,6 +14,6 @@
     - server.key  证书私钥
   - config文件夹
     - docker部署的话，指的是容器内的/app/config，宿主机上指对应的映射的目录
-    - 非docker部署的话，指QMEDIASYNC.ext同级的config目录
+    - 非docker部署的话，指QMEDIASYNC.exe同级的config目录
 - 重启容器或进程
-- 浏览器打开http://qmediasync_ip:8094
+- 浏览器打开https://qmediasync_ip:8094

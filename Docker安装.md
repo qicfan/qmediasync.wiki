@@ -15,8 +15,7 @@ docker run -d \
   -p 8094:8094 \
   -v /vol1/1000/docker/qmediasync/config:/app/config \
   -v /vol1/1000/网盘:/media \
-  -e TZ=Asia/Shanghai -e DB_HOST=localhost -e DB_PORT=5432 -e DB_USER=qms \
-  -e DB_PASSWORD=qms123456 -e DB_NAME=qms \
+  -e TZ=Asia/Shanghai \
   --restart unless-stopped \
   qicfan/qmediasync:latest
 ```

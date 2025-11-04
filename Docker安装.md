@@ -41,11 +41,11 @@ services:
             - /vol2/1000/网盘:/media
         environment:
             - TZ=Asia/Shanghai
-            - DB_HOST=localhost
-            - DB_PORT=5432
-            - DB_USER=qms
-            - DB_PASSWORD=qms123456
-            - DB_NAME=qms
+            - DB_HOST=localhost  # 如果不用自己的数据库请删除，不懂千万不要改
+            - DB_PORT=5432 # 如果不用自己的数据库请删除，不懂千万不要改
+            - DB_USER=qms # 如果不用自己的数据库请删除，不懂千万不要改
+            - DB_PASSWORD=qms123456 # 如果不用自己的数据库请删除，不懂千万不要改
+            - DB_NAME=qms # 如果不用自己的数据库请删除，不懂千万不要改
 
 networks:
     default:
@@ -77,11 +77,11 @@ docker-compose down
 | 变量名 | 默认值          | 说明     |
 | ------ | --------------- | -------- |
 | `TZ`   | `Asia/Shanghai` | 时区设置 |
-| `DB_HOST`   | `localhost` | 数据库主机名 |
-| `DB_PORT`   | `5432` | 数据库端口 |
-| `DB_USER`   | `qms` | 数据库用户名 |
-| `DB_PASSWORD`   | `qms123456` | 数据库密码 |
-| `DB_NAME`   | `qms` | 数据库名称 |
+| `DB_HOST`   | `localhost` | 数据库主机，如果不用自己的数据库请删除，千万不要改 |
+| `DB_PORT`   | `5432` | 数据库端口，如果不用自己的数据库请删除，千万不要改 |
+| `DB_USER`   | `qms` | 数据库用户名，如果不用自己的数据库请删除，千万不要改 |
+| `DB_PASSWORD`   | `qms123456` | 数据库密码，如果不用自己的数据库请删除，千万不要改 |
+| `DB_NAME`   | `qms` | 数据库名称，如果不用自己的数据库请删除，千万不要改 |
 
 ## 端口说明
 

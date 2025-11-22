@@ -1,3 +1,9 @@
+### 注意事项
+1. 下面输入的emby地址无所谓公网内网，只要能访问到emby即可(你甚至能代理一台公网的emby)
+2. strm设置中的直链地址需要可以被emby访问到，一般都是局域网地址
+
+### 使用步骤
+
 - 打开项目前台：http://qmediasync_ip.12333
 - 进入 系统设置 - Emby外
 - 输入你的emby的地址，格式：http://your_emby_ip:your_emby_port

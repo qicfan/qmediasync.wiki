@@ -1,8 +1,6 @@
 下载同windows
 
 linux压缩包默认不含postgres数据库，需要手动安装或者使用已有的数据库
-目前版本暂时不支持自动化操作，下个版本会附带初始化脚本，如果不明白怎么折腾请使用docker版本
-
 
 环境变量：
 
@@ -13,3 +11,33 @@ linux压缩包默认不含postgres数据库，需要手动安装或者使用已�
 | `DB_USER`   | `qms` | 数据库用户名，如果不用自己的数据库请删除，不懂千万不要改 |
 | `DB_PASSWORD`   | `qms123456` | 数据库密码，如果不用自己的数据库请删除，不懂千万不要改 |
 | `DB_NAME`   | `qms` | 数据库名称，如果不用自己的数据库请删除，不懂千万不要改 |
+
+## 使用内置脚本安装数据库并设置QMediaSync为服务开机启动
+- 下载压缩包并解压到目录，假定解压到了/mnt/QMediaSync_linux_x86_64
+- 切换到该目录：```cd /mnt/QMediaSync_linux_x86_64```
+- 执行初始化脚本：```sudo ./scripts/linux-init.sh -v 15 -u qms -p 123123 -h localhost```
+- 等待脚本执行完成
+- 启动QMediaSync测试是否成功：```./QMediaSync```
+- 如果可以正常启动说明安装没有问题，按ctrl+c退出QMediaSync
+- 将QMediaSync添加为系统服务并开机启动：```./scripts/linux-init.sh -i```
+- 等待脚本执行完成
+- 打开浏览器访问:http://ip:12333
+- 如果正常打开并登录（用户名：admin   密码：admin123），说明安装完成
+- 如果有问题，请将截图发给作者。
+
+## 后续操作
+
+重启服务
+```bash
+sudo systemctl restart qmediasync
+```
+
+停止服务
+```bash
+sudo systemctl stop qmediasync
+```
+
+启动服务
+```bash
+sudo systemctl start qmediasync
+```

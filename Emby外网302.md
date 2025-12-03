@@ -5,7 +5,7 @@
 ### 使用步骤
 
 - 打开项目前台：http://qmediasync_ip.12333
-- 进入 系统设置 - Emby外
+- 进入 系统设置 - Emby
 - 输入你的emby的地址，格式：http://your_emby_ip:your_emby_port
    - 例如http://192.168.1.1:8096
 

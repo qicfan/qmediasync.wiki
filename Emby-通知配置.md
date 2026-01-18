@@ -13,12 +13,12 @@
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/17ed23b7-dfb3-4269-b557-f3f1e65c0d6b" />
 
 2. 添加Emby通知
-  - 进入控制台
-  - 在左侧菜单找到**XXX 首选项**下的**通知**，点击进入通知页面（XXX是当前登录用户的名字）
-  - 点击**添加通知**按钮，选择**Webhooks**
-  - 在弹出的对话框中输入：
-     - 名称：QMediaSync或自定义
-     - 网址：QMediaSync地址/emby/webhook，例如：http://192.168.0.2:12333/emby/webhook    将 http://192.168.0.2:12333 替换为你访问QMediaSync的地址即可，该地址必须能被Emby访问到
+   - 进入控制台
+   - 在左侧菜单找到**XXX 首选项**下的**通知**，点击进入通知页面（XXX是当前登录用户的名字）
+   - 点击**添加通知**按钮，选择**Webhooks**
+   - 在弹出的对话框中输入：
+      - 名称：QMediaSync或自定义
+      - 网址：QMediaSync地址/emby/webhook，例如：http://192.168.0.2:12333/emby/webhook    将 http://192.168.0.2:12333 替换为你访问QMediaSync的地址即可，该地址必须能被Emby访问到
      - 请求内容类型：选择application/json
      - Events勾选：
          - 媒体库：已添加新媒体、媒体已移除（不要勾选**按剧集和专辑对通知进行分组**）

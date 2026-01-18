@@ -2,6 +2,8 @@
 - Emyb媒体入库自动提取媒体信息且发送入库消息（简化版）
 - Emby媒体删除发送消息（简化版）
 
+通知地址：**http://qmediasync_ip:12333/emby/webhook**
+
 下面是详细的配置步骤：
 1. 生成Emby API Key
    - 打开Emby首页

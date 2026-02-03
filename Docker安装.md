@@ -82,6 +82,19 @@ docker-compose down
 | `DB_PASSWORD`   | `qms123456` | 数据库密码，如果不用自己的数据库请删除，不懂千万不要改 |
 | `DB_NAME`   | `qms` | 数据库名称，如果不用自己的数据库请删除，不懂千万不要改 |
 
+可以在compose文件中添加环境变量，也可以在/aoo/config/.env文件中增加，.env文件的格式如下：
+```
+DB_TYPE=postgres
+DB_USER=qms
+DB_PASSWORD=123123
+DB_NAME=qms
+DB_HOST=192.168.31.1
+DB_PORT=5432
+```
+一行一个变量，=前后不能有空格
+
+.env文件的优先级大于系统环境变量
+
 ## 端口说明
 
 - **12333**: HTTP 服务端口

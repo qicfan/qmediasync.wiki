@@ -1,3 +1,7 @@
+### v0.12.22版本以后，windows的数据库和临时文件都放置在%LOCALAPPDATA%\QMediaSync目录，如果要删除软件，请手动删除该目录
+### 软件启动后会在通知栏添加图标，如果要退出本软件，需要通知栏右键-退出；否则无法完全退出
+
+
 1. 请在[Release](https://github.com/qicfan/qmediasync/releases)页面下载Windows和您所用架构的压缩包
 2. 解压
 3. 打开QMediaSync.exe

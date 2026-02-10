@@ -17,6 +17,8 @@ docker run -d \
   -v /vol1/1000/docker/qmediasync/config:/app/config \
   -v /vol1/1000/网盘:/media \
   -e TZ=Asia/Shanghai \
+  -e GUID=1000 \
+  -e GPID=1001 \
   --restart unless-stopped \
   qicfan/qmediasync:latest
 ```
@@ -41,6 +43,8 @@ services:
             - /vol2/1000/网盘:/media
         environment:
             - TZ=Asia/Shanghai
+            - GUID=1000 # 用户ID,飞牛系统专用，其他系统或使用其他用户请自行修改
+            - GPID=1001 # 用户组ID，飞牛系统专用，其他系统或使用其他用户请自行修改
 
 networks:
     default:

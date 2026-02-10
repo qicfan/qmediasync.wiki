@@ -75,7 +75,7 @@ docker-compose down
 
 可以在compose文件中添加环境变量，也可以在/aoo/config/.env文件中增加，.env文件的格式如下：
 ```
-TZ=`Asia/Shanghai
+TZ=Asia/Shanghai
 ```
 一行一个变量，=前后不能有空格
 

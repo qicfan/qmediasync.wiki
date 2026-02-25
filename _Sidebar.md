@@ -9,6 +9,7 @@
   - [[Linux 安装使用]]
   - [[Mac 安装使用]]
   - [[数据库的选择]]
+  - [[Dokcer Postgres安装指南]]
 - **STRM同步**
   - [[STRM 同步]]
 - **EMBY**

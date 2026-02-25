@@ -19,9 +19,11 @@ services:
 添加compose然后构建就会创建postgres容器，这时候数据库就已经可以用了，接下来安装QMediaSync，docker为例：
 - 安装过程参考其他安装文章
 - 首次安装如图选择：
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/20634cc3-f7cc-4ee3-9028-50fe5ae4bafb" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/45044cc9-a125-459d-afaa-bbf14ce9b232" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/8655e796-b0d3-43bc-9e5a-5dae9bfd1465" />
+
 - 点击“保存配置”
 - 重启QMediaSync或者容器
 - 重新进入web管理后台

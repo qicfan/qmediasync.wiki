@@ -2,6 +2,9 @@
 - 如果无法启动，则删除docker容器，删除本地镜像，然后重新构建compose.如果第一次启动报错，重启即可。
 - 因为很多docker面板的升级操作不会删除容器，导致新镜像的入口程序不对。
 
+### windows下闪退问题
+如果打开应用闪退，请删除整个软件目录，下载最新版再使用。建议提前备份好数据，因为这个操作会清空所有数据。
+
 ### OPENIST的302问题
 - 通过本项目生成的openlist的strm文件内的链接是类似这样的：http://openlist_domain_or_ip:5244/d/expample_cloud/expample_dir/expample.mp4?sign=xxxxx
 - 所以如果要外网302使用，[openlist_domain_or_ip]必须可以被外网访问到。

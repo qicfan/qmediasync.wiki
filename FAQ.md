@@ -5,6 +5,15 @@
 ### windows下闪退问题
 如果打开应用闪退，请删除整个软件目录，下载最新版再使用。建议提前备份好数据，因为这个操作会清空所有数据。
 
+### 飞牛影视使用问题
+由于飞牛影视会将strm文件内的链接直接发给播放器(即客户端），所以STRM直连地址需要填写局域网IP或者外网IP域名（外网使用的话）
+设置路径：STRM同步 - STRM设置- STRM直连地址
+检查下STRM同步 - STRM设置 - STRM直连地址
+
+局域网使用请填写局域网IP，比如：http://192.168.1.1:12333/
+外网使用请填写外网能访问的IP或者域名，比如：http://yourdomain.com:12333/
+
+
 ### OPENIST的302问题
 - 通过本项目生成的openlist的strm文件内的链接是类似这样的：http://openlist_domain_or_ip:5244/d/expample_cloud/expample_dir/expample.mp4?sign=xxxxx
 - 所以如果要外网302使用，[openlist_domain_or_ip]必须可以被外网访问到。

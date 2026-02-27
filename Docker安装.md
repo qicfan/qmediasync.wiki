@@ -79,7 +79,7 @@ docker-compose down
 | `GUID`   |  | 用来启动QMediaSync的用户ID，飞牛下可以传入1000 |
 | `GPID`   |  | 用来启动QMediaSync的用户组ID，飞牛下可以传入1001 |
 
-**GUID**和**GPID**必须成对设置，必能只设置一个，如果你不设置改变量，默认以root用户启动。
+**GUID**和**GPID**必须成对设置不能只设置一个，如果你不设置改变量，默认以root用户启动。
 如果要跟其他容器联动，请使用一致的GUID和GPID。比如QMeidaSync里设置了GUID=1000，GPID=1001，Emby中也要对应设置UID=1000，GID=1001
 
 可以在compose文件中添加环境变量，也可以在/aoo/config/.env文件中增加，.env文件的格式如下：

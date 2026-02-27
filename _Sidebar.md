@@ -12,6 +12,7 @@
   - [[Dokcer Postgres安装指南]]
 - **使用**
   - [[生成 STRM]]
+  - [[刮削完成后自动生成STRM]]
 - **EMBY**
   - [[Emby外网302]]
   - [[Emby 媒体信息提取]]

@@ -21,7 +21,7 @@ services:
         ipv4_address: 172.25.0.3
 
   qmediasync:
-    image: qicfan/qmediasync:beta
+    image: qicfan/qmediasync:latest
     container_name: qmediasync
     restart: always
     depends_on:

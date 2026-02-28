@@ -9,7 +9,7 @@ services:
     image: postgres:17          # 使用官方 Postgres 镜像
     container_name: postgres        # 指定容器名称
     environment:
-      POSTGRES_USER: postgers          # 数据库用户名
+      POSTGRES_USER: postgres          # 数据库用户名
       POSTGRES_PASSWORD: "123123"      # 数据库密码
       POSTGRES_DB: postgres            # 默认创建的数据库名
     ports:

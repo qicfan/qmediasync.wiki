@@ -102,7 +102,7 @@ services:
 | 容器内路径    | 宿主机路径                           | 说明                     |
 | ------------- | ------------------------------------ | ------------------------ |
 |`/var/lib/postgresql/data` | `/vol1/1000/docker/postgres/data` | postgres数据库目录，用来持久化数据库，否则重构postgres容器数据就没了|
-| `/app/config` | `/vol1/1000/docker/qmediasync/config` | 配置文、数据、日志目录   |
+| `/app/config` | `/vol1/1000/docker/qmediasync/config` | 配置文件、数据、日志目录   |
 | `/media`      | `/vol1/1000/网盘`                    | 存放 STRM 和元数据的目录 |
 
 ## 环境变量
@@ -116,7 +116,7 @@ services:
 **GUID**和**GPID**必须成对设置不能只设置一个，如果你不设置该变量，默认以root用户启动。
 如果要跟其他容器联动，请使用一致的GUID和GPID。比如QMeidaSync里设置了GUID=1000，GPID=1001，Emby中也要对应设置UID=1000，GID=1001
 
-可以在compose文件中添加环境变量，也可以在/aoo/config/.env文件中增加，.env文件的格式如下：
+可以在compose文件中添加环境变量，也可以在/app/config/.env文件中增加，.env文件的格式如下：
 ```
 TZ=Asia/Shanghai
 ```

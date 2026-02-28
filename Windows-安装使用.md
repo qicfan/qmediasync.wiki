@@ -17,7 +17,8 @@
 Postgres安装方式：
 1. 下载安装包，连接:[https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 2. 在该页面上选择14或者15版本，然后下载windows_x86-64版本即可
-<img width="1905" height="938" alt="image" src="https://github.com/user-attachments/assets/615729fe-0d41-4df8-9da0-1d7c0f4e624b" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/615729fe-0d41-4df8-9da0-1d7c0f4e624b" />
+
 3. 安装下载好的软件
 4. 打开QMediaSync进行数据库配置
 5. 重启QMediaSync使用

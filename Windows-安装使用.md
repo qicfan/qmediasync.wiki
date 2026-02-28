@@ -19,7 +19,13 @@ Postgres安装方式：
 2. 在该页面上选择14或者15版本，然后下载windows_x86-64版本即可
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/615729fe-0d41-4df8-9da0-1d7c0f4e624b" />
 
-3. 安装下载好的软件
-4. 打开QMediaSync进行数据库配置
-5. 重启QMediaSync使用
+3. 安装下载好的软件,安装流程：
+<img width="708" height="549" alt="微信图片_20260228171602_17_41" src="https://github.com/user-attachments/assets/1b5df9ae-ec60-40fd-86dc-c0b6ac7c9154" />
+<img width="708" height="549" alt="微信图片_20260228171626_18_41" src="https://github.com/user-attachments/assets/3f11cc87-3821-4ef0-9f9c-bbba694ec662" />
+<img width="708" height="549" alt="微信图片_20260228171653_19_41" src="https://github.com/user-attachments/assets/08893f30-8b7c-447d-ad1f-539490cff9a0" />
+<img width="708" height="549" alt="微信图片_20260228171721_20_41" src="https://github.com/user-attachments/assets/bc19280b-26e4-479f-8373-9fff0f0f91be" />
+<img width="708" height="549" alt="微信图片_20260228171751_21_41" src="https://github.com/user-attachments/assets/508c6ddb-6424-496a-85fc-cfe88d0a5dfb" />
+4. 然后一路下一步直到完成，数据库服务会自动添加并开机启动。
+5. 打开QMediaSync进行数据库配置
+6. 重启QMediaSync使用
 

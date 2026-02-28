@@ -25,6 +25,7 @@ Postgres安装方式：
 <img width="708" height="549" alt="微信图片_20260228171653_19_41" src="https://github.com/user-attachments/assets/08893f30-8b7c-447d-ad1f-539490cff9a0" />
 <img width="708" height="549" alt="微信图片_20260228171721_20_41" src="https://github.com/user-attachments/assets/bc19280b-26e4-479f-8373-9fff0f0f91be" />
 <img width="708" height="549" alt="微信图片_20260228171751_21_41" src="https://github.com/user-attachments/assets/508c6ddb-6424-496a-85fc-cfe88d0a5dfb" />
+
 4. 然后一路下一步直到完成，数据库服务会自动添加并开机启动。
 5. 打开QMediaSync进行数据库配置
 6. 重启QMediaSync使用

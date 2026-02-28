@@ -1,11 +1,3 @@
-### 如果使用内嵌postgres数据库，只能使用bridge模式，**不能使用host模式**
-#### 创建数据目录，可在shell操作也可在nas可视化环境操作
-```bash
-mkdir -p /vol1/1000/docker/postgres/data
-mkdir -p /vol1/1000/docker/qmediasync/config
-mkdir -p /vol1/1000/网盘
-```
-
 ### 使用 Docker Compose 和 外置 Postgres容器
 
 1. 没有postgres容器的情况（compose含postgres容器）,飞牛系统为例，其他系统自己修改路径
@@ -14,7 +6,7 @@ mkdir -p /vol1/1000/网盘
 services:
   # 数据库服务
   postgres:
-    image: postgres:latest          # 使用官方 Postgres 镜像
+    image: postgres:17          # 使用官方 Postgres 镜像
     container_name: postgres        # 指定容器名称
     environment:
       POSTGRES_USER: postgers          # 数据库用户名
@@ -23,10 +15,13 @@ services:
     ports:
       - "15432:5432"                  # 将端口映射到宿主机，便于外部连接，这里映射的是15432端口，如果其他服务要用不要写错
     volumes:
-      - /vol1/1000/docker/postgres/data:/var/lib/postgresql/data # 数据持久化
+      - ./postgres/data:/var/lib/postgresql/data # 数据持久化
+    networks:
+      qms:
+        ipv4_address: 172.25.0.3
 
   qmediasync:
-    image: qicfan/qmediasync:latest
+    image: qicfan/qmediasync:beta
     container_name: qmediasync
     restart: always
     depends_on:
@@ -37,8 +32,18 @@ services:
       #- "12332:12332"                 # https Web后台管理端口的
       #- "8094:8094"                   # https Emby代理端口
     volumes:
-      - /vol1/1000/docker/qmediasync/config:/app/config           # 必须有，运行日志和数据
+      - ./config:/app/config           # 必须有，运行日志和数据
       - /vol1/1000/网盘:/media         # 用来存放strm和元数据的目录，必须有，前后路径都可以自定义
+    networks:
+      qms:
+        ipv4_address: 172.25.0.2
+        
+networks:
+  qms:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.25.0.0/16
 ```
 #### 如果构建时postgres容器启动失败，日志显示：0.0.0.0:5432:x.x.x.x:5432/tcp: address already in use 说明你已经安装过postgres，跳到下面的步骤即可。
 

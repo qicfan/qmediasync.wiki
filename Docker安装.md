@@ -6,7 +6,7 @@ mkdir -p /vol1/1000/docker/qmediasync/config
 mkdir -p /vol1/1000/网盘
 ```
 
-### 使用 Docker Compose
+### 使用 Docker Compose 和 外置 Postgres容器
 
 1. 没有postgres容器的情况（compose含postgres容器）,飞牛系统为例，其他系统自己修改路径
 
@@ -65,6 +65,34 @@ services:
 <img width="810" height="769" alt="微信图片_20260228115206_13_41" src="https://github.com/user-attachments/assets/1ebf88a5-d843-4537-9a20-8dd9cdffc9fc" />
 <img width="775" height="890" alt="微信图片_20260228115220_14_41" src="https://github.com/user-attachments/assets/5b4498c2-1d1d-495e-8285-b214162d4eb4" />
 <img width="981" height="1228" alt="微信图片_20260228115553_15_41" src="https://github.com/user-attachments/assets/71f825f2-2a45-45de-9735-b4135b5cdd51" />
+
+- 保存后，重启容器，再次进入http://ip:12333
+- 使用默认用户名密码：admin:admin123登录
+
+### 使用 Docker Compose 和 内置 Postgres
+#### 内置Postgres可以简化安装过程，但是稳定性欠佳，推荐使用外置Postgres容器
+
+1. Docker Compose
+```
+services:
+  qmediasync:
+    image: qicfan/qmediasync:latest
+    container_name: qmediasync
+    restart: always
+    ports:
+      - "12333:12333"                  # Web后台管理端口
+      - "8095:8095"                    # Emby代理端口,302需要访问该端口
+      #- "12332:12332"                 # https Web后台管理端口的
+      #- "8094:8094"                   # https Emby代理端口
+    volumes:
+      - /vol1/1000/docker/qmediasync/config:/app/config           # 必须有，运行日志和数据
+      - /vol1/1000/网盘:/media         # 用来存放strm和元数据的目录，必须有，前后路径都可以自定义
+```
+启动容器
+- 首次启动容器访问http://ip:12333会进入配置界面
+- 如图选择：
+<img width="810" height="769" alt="微信图片_20260228115206_13_41" src="https://github.com/user-attachments/assets/1ebf88a5-d843-4537-9a20-8dd9cdffc9fc" />
+<img width="790" height="885" alt="微信图片_20260228120816_16_41" src="https://github.com/user-attachments/assets/f1312546-7b9d-4605-a06b-49bb36857fa0" />
 
 - 保存后，重启容器，再次进入http://ip:12333
 - 使用默认用户名密码：admin:admin123登录

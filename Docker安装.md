@@ -40,7 +40,7 @@ services:
       - /vol1/1000/docker/qmediasync/config:/app/config           # 必须有，运行日志和数据
       - /vol1/1000/网盘:/media         # 用来存放strm和元数据的目录，必须有，前后路径都可以自定义
 ```
-#### 如果构建时postgres容器启动失败，日志显示：0.0.0.0:5432:192.168.16.2:5432/tcp: address already in use 说明你已经安装过postgres，跳到下面的步骤即可。
+#### 如果构建时postgres容器启动失败，日志显示：0.0.0.0:5432:x.x.x.x:5432/tcp: address already in use 说明你已经安装过postgres，跳到下面的步骤即可。
 
 2. 已有postgres容器的情况：
 ```

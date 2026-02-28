@@ -21,7 +21,7 @@ services:
       POSTGRES_PASSWORD: "123123"      # 数据库密码
       POSTGRES_DB: postgres            # 默认创建的数据库名
     ports:
-      - "5432:5432"                  # 将端口映射到宿主机，便于外部连接
+      - "15432:5432"                  # 将端口映射到宿主机，便于外部连接，这里映射的是15432端口，如果其他服务要用不要写错
     volumes:
       - /vol1/1000/docker/postgres/data:/var/lib/postgresql/data # 数据持久化
 

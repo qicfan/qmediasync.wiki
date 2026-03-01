@@ -45,7 +45,6 @@ networks:
       config:
         - subnet: 172.25.0.0/16
 ```
-#### 如果构建时postgres容器启动失败，日志显示：0.0.0.0:5432:x.x.x.x:5432/tcp: address already in use 说明你已经安装过postgres，跳到下面的步骤即可。
 
 2. 已有postgres容器的情况：
 ```

@@ -17,6 +17,7 @@
 ### OPENIST的302问题
 - 通过本项目生成的openlist的strm文件内的链接是类似这样的：http://openlist_domain_or_ip:5244/d/expample_cloud/expample_dir/expample.mp4?sign=xxxxx
 - 所以如果要外网302使用，[openlist_domain_or_ip]必须可以被外网访问到。
+- 默认会使用网盘账号中的Openlist地址作为strm的域名，也可以通过STRM同步目录的自定义STRM直连地址来改变。
 
 ### STRM同步
 - 非常重要的一点请把电视剧和电影分开添加同步目录。目前电影同步非常快，电视剧很慢，混合在一起效率太低。

@@ -1,5 +1,5 @@
 ### 百度网盘应用审核中暂时无法使用，授权会报403
-### v0.14及以后版本无法登录
+### v0.14及以后版本使用postgres数据库无法登录
 - 请修改配置文件config/config.yml，将database: qmediasync改个名字，比如：database: qmediasync2，然后重启容器，使用config.yml文件最下民的adminUsername和adminPassword的值登录即可。
 
 ### v0.11版本后切换为postgres数据库可能的问题

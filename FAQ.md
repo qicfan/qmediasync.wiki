@@ -1,4 +1,5 @@
 ### 百度网盘应用审核中暂时无法使用，授权会报403
+### v0.14及以后版本如果无法登录，请修改配置文件config/config.yml，将database: qmediasync改个名字，比如：database: qmediasync2，然后重启容器，使用config.yml文件最下民的adminUsername和adminPassword的值登录即可。
 
 ### v0.11版本后切换为postgres数据库可能的问题
 - 如果无法启动，则删除docker容器，删除本地镜像，然后重新构建compose.如果第一次启动报错，重启即可。

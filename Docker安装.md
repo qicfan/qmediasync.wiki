@@ -18,7 +18,7 @@ services:
       - ./postgres/data:/var/lib/postgresql/data # 数据持久化
     networks:
       qms:
-        ipv4_address: 172.25.0.3
+        ipv4_address: 172.200.0.3
 
   qmediasync:
     image: qicfan/qmediasync:latest
@@ -36,14 +36,14 @@ services:
       - /vol1/1000/网盘:/media         # 用来存放strm和元数据的目录，必须有，前后路径都可以自定义
     networks:
       qms:
-        ipv4_address: 172.25.0.2
+        ipv4_address: 172.200.0.2
         
 networks:
   qms:
     driver: bridge
     ipam:
       config:
-        - subnet: 172.25.0.0/16
+        - subnet: 172.200.0.0/16
 ```
 
 2. 已有postgres容器的情况：

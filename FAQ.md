@@ -1,4 +1,3 @@
-### 百度网盘应用审核中暂时无法使用，授权会报403
 ### v0.14及以后版本使用postgres数据库无法登录
 - 请修改配置文件config/config.yml，将database: qmediasync改个名字，比如：database: qmediasync2，然后重启容器，使用config.yml文件最下民的adminUsername和adminPassword的值登录即可。
 
@@ -63,3 +62,7 @@
 - 在同步记录详情的日志里找到这几个有变化的strm文件
 - 到网盘对应目录检查目录下是否有同名不同扩展名的视频文件
 - 如果有多个同名不同扩展名的视频，只保留一个，其他都删掉
+
+### 如何完全清空数据
+- sqlite数据库：删除config下的所有内容
+- postgres数据库：删除qmediasync数据库（如果自定义了数据库名称则删除自定义的数据库）；或者删除config/config.yml然后重启qms，在配置向导中测试完数据库连接时选择清空数据库。
